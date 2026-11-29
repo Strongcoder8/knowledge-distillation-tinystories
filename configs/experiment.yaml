@@ -1,0 +1,10 @@
+teacher_id: roneneldan/TinyStories-33M
+student_target_params: [3000000, 5000000]
+data_total_stories: 50000
+data_fractions: [0.1, 0.25, 0.5, 1.0]
+context_length: 256
+training_modes: [baseline, kd]
+alpha: 0.5
+temperature: 2.0
+seed: 42
+# Hyperparameters and exact architecture to be frozen after pilot benchmark.
